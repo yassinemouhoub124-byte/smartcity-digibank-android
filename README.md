@@ -1,3 +1,5 @@
+> Download and extract `smartcity-android-source.zip` to access the source files and run the setup below.
+
 # SmartCity DigiBank for Android
 
 A Java Android coursework prototype for simulated city services, built for CENG 403. It pairs an Android app with a local Node.js CityController; payments, chargers, gates and city services are simulated.
